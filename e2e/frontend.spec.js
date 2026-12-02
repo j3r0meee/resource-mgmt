@@ -1,4 +1,4 @@
-
+require('./playwright-coverage');
 const { test, expect } = require('@playwright/test');
 const fs = require('fs/promises');
 const path = require('path');
